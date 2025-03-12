@@ -7,12 +7,12 @@
 > - [[주요 기능]()]
 
 ## 🌀 기획
-> - [[api 명세서](https://github.com/100-hours-a-week/1-team-1danhebojo-wiki/wiki/api-%EB%AA%85%EC%84%B8%EC%84%9C)]
+> - [[api 명세서](]
 > - [폴더 정보]
 > - [[컨벤션룰]()]
 
 ## 🌀 아키텍처
-> - [[아키텍처 이미지]()]
+> - [[아키텍처 이미지](https://github.com/100-hours-a-week/1-team-1danhebojo-wiki/wiki/api-%EB%AA%85%EC%84%B8%EC%84%9C))]
 > - [[기술적 의사결정]()]
 
 ## 🌀 일정
