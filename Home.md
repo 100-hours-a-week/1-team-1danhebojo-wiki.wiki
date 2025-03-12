@@ -8,7 +8,7 @@
 
 ## 🌀 기획
 > - [[api 명세서](https://github.com/100-hours-a-week/1-team-1danhebojo-wiki/wiki/api-%EB%AA%85%EC%84%B8%EC%84%9C)]
-> - [[컨포넌트 정보]()]
+> - [폴더 정보]
 > - [[컨벤션룰]()]
 
 ## 🌀 아키텍처
