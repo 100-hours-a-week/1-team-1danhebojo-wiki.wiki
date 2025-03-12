@@ -3,7 +3,7 @@
 
 ## 🌀 소개
 > - [[서비스 소개]()]
-> - [[만든 사람들]()]
+> - [[만든 사람들](https://github.com/100-hours-a-week/1-team-1danhebojo-wiki/wiki/%EB%A7%8C%EB%93%A0-%EC%82%AC%EB%9E%8C%EB%93%A4)]
 > - [[주요 기능]()]
 
 ## 🌀 기획
