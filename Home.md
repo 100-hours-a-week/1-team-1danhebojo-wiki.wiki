@@ -7,7 +7,7 @@
 > - [[주요 기능]()]
 
 ## 🌀 기획
-> - [[api 명세서](]
+> - [[api 명세서](https://docs.google.com/spreadsheets/d/1wis4S0Fq3AzOhnml90axSMPcYc6pB6IiJguuvBrk704/edit?gid=1878554884#gid=1878554884)]
 > - [폴더 정보]
 > - [[컨벤션룰]()]
 
