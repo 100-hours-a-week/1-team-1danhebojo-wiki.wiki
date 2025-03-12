@@ -2,7 +2,7 @@
  - 프로젝트 기간:2025.02.17 ~ 진행중
 
 ## 🌀 소개
-> - [[서비스 소개]()]
+> - [[서비스 소개](https://github.com/100-hours-a-week/1-team-1danhebojo-wiki/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%86%8C%EA%B0%9C)]
 > - [[만든 사람들](https://github.com/100-hours-a-week/1-team-1danhebojo-wiki/wiki/%EB%A7%8C%EB%93%A0-%EC%82%AC%EB%9E%8C%EB%93%A4)]
 > - [[주요 기능]()]
 
