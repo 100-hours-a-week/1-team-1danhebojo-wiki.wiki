@@ -12,7 +12,7 @@
 > - [[컨벤션룰]()]
 
 ## 🌀 아키텍처
-> - [[아키텍처 이미지](https://github.com/100-hours-a-week/1-team-1danhebojo-wiki/wiki/api-%EB%AA%85%EC%84%B8%EC%84%9C))]
+> - [[아키텍처 이미지](https://github.com/100-hours-a-week/1-team-1danhebojo-wiki/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%9D%B4%EB%AF%B8%EC%A7%80)]
 > - [[기술적 의사결정]()]
 
 ## 🌀 일정
